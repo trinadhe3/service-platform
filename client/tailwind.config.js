@@ -1,24 +1,43 @@
 /** @type {import('tailwindcss').Config} */
 export default {
-	content: ["./index.html", "./src/**/*.{js,jsx}"],
+	darkMode: ["class"],
+	content: ["./index.html", "./src/**/*.{ts,tsx}"],
 	theme: {
 		extend: {
 			colors: {
-				brand: {
-					50: "#f8f7f1",
-					100: "#ece8d8",
-					200: "#d8ceae",
-					300: "#c3b381",
-					400: "#ae9758",
-					500: "#8f793f",
-					600: "#6f5f31",
-					700: "#504424",
-					800: "#312a17",
-					900: "#19160d",
+				border: "hsl(var(--border))",
+				input: "hsl(var(--input))",
+				ring: "hsl(var(--ring))",
+				background: "hsl(var(--background))",
+				foreground: "hsl(var(--foreground))",
+				primary: {
+					DEFAULT: "#6366f1",
+					foreground: "#ffffff",
+				},
+				secondary: {
+					DEFAULT: "#8b5cf6",
+					foreground: "#ffffff",
+				},
+				accent: {
+					DEFAULT: "#06b6d4",
+					foreground: "#ffffff",
+				},
+				muted: {
+					DEFAULT: "#f1f5f9",
+					foreground: "#475569",
+				},
+				card: {
+					DEFAULT: "hsl(var(--card))",
+					foreground: "hsl(var(--card-foreground))",
 				},
 			},
 			boxShadow: {
-				panel: "0 14px 35px rgba(25, 22, 13, 0.15)",
+				soft: "0 10px 30px rgba(99, 102, 241, 0.14)",
+			},
+			borderRadius: {
+				lg: "var(--radius)",
+				md: "calc(var(--radius) - 2px)",
+				sm: "calc(var(--radius) - 4px)",
 			},
 		},
 	},
